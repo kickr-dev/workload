@@ -5,7 +5,7 @@ include:
 
   # Helm template
   # https://gitlab.com/to-be-continuous/helm
-  - remote: https://gitlab.com/to-be-continuous/helm/-/raw/c974755ae7b97cd4164a8c5ac0d52d85ac0766b4/templates/gitlab-ci-helm.yml # 9.7.2
+  - remote: https://gitlab.com/to-be-continuous/helm/-/raw/bd63a46fbb6fe8a45cf6ec445ee05ebbcd813678/templates/gitlab-ci-helm.yml # 9.7.4
     inputs:
       chart-dir: chart
       package-args: package --dependency-update
